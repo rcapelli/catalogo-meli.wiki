@@ -31,6 +31,6 @@ Las imágenes de los productos se muestran gracias a Picasso<br/>
 Manejo de errores<br/>
 Logs<br/>
 
-### Contacto
+## Contacto
 
 Para comunicarte conmigo, no dudes en hacerlo vía [LinkedIn](https://www.linkedin.com/in/ricardo-capelli-90001875/)
