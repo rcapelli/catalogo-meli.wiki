@@ -26,6 +26,8 @@ La aplicación está desarrollada en el lenguaje Kotlin, puede correr en disposi
 Dentro de la misma, cuenta con distintos patrones de diseño, como el Singleton y el Repository<br/>
 Para poder rotar la pantalla manteniendo vivo el estado de la app, se aplicó el uso de la arquitectura MVVM<br/>
 La navegación entre fragments se realizó con Navigation Component<br/>
+Contenido de Material Components dentro de Layouts<br/>
+Test Unitario utilizando JUnit<br/>
 Para el consumo de la API Rest, se utiliza Retrofit<br/>
 Las imágenes de los productos se muestran gracias a Picasso<br/>
 Manejo de errores<br/>
